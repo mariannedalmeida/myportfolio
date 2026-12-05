@@ -17,7 +17,7 @@ export default function menu() {
       </p>
       <div className="flex justify-center gap-4 py-10 px-10">
         <a
-          href="/cv.pdf"
+          href="/CV.pdf"
           download
           className="inline-block bg-rose text-fond mx-6 px-4 py-3 rounded-full"
         >
